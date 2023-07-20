@@ -35,7 +35,7 @@ jupyter notebook
 * Jupyter Notebook还支持在代码中使用图形库（如matplotlib、seaborn等）来绘制图表和可视化数据。
 * 如果需要安装其他内核或扩展Jupyter Notebook的功能，可以使用pip或conda等包管理工具进行安装。
 
-### 2. 绘制各种图形**
+### 2. 绘制各种图形
 
 ```
 import numpy as np
