@@ -55,3 +55,30 @@ df.corr()
 df.describe()
 
 ```
+
+通过 scatter_matrix 函数绘制了 DataFrame 中的散点图矩阵，以直观地展示数据中多个数值型列之间的相关性和分布情况。
+
+```
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# 导入 sklearn 中的数据集
+from sklearn.datasets import load_wine
+data = load_wine()
+
+# 创建 DataFrame，将数据集中的特征数据存储在 df_X 中
+df_X = pd.DataFrame(data.data, columns=data.feature_names)
+
+# 创建 DataFrame，将数据集中的目标数据存储在 df_y 中，并指定列名为 "kind(target)"
+df_y = pd.DataFrame(data.target, columns=["kind(target)"])
+
+# 合并 df_X 和 df_y，按列连接数据，构成最终的 DataFrame df
+df = pd.concat([df_X, df_y], axis=1)
+
+# 绘制 DataFrame df 中所有数值型列之间的散点图矩阵
+from pandas.plotting import scatter_matrix
+_ = scatter_matrix(df, figsize=(15, 15))
+
+# 绘制 DataFrame df 中的第 1、第 10 和倒数第 1 三个数值型列之间的散点图矩阵
+_ = scatter_matrix(df.iloc[:, [0, 9, -1]])
+```
