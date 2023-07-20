@@ -35,8 +35,27 @@ jupyter notebook
 * Jupyter Notebook还支持在代码中使用图形库（如matplotlib、seaborn等）来绘制图表和可视化数据。
 * 如果需要安装其他内核或扩展Jupyter Notebook的功能，可以使用pip或conda等包管理工具进行安装。
 
+### 2. 绘制各种图形**
 
+```
+import numpy as np
+import matplotlib.pyplot as plt
 
+x2 = np.arange(100)  # 创建包含 0 到 99 的数组 x2
+
+y2 = x2 * np.random.rand(100)  # 用 0 到 1 之间的随机数对 x2 进行元素级乘法，得到数组 y2
+
+plt.scatter(x2, y2)  # 绘制散点图，以 x2 为横坐标，y2 为纵坐标
+
+plt.hist(y2, bins=5)  # 绘制直方图，以 y2 的值为数据，将数据分为 5 个区间
+
+plt.bar(x2, y2)  # 绘制条形图，以 x2 为横坐标，y2 为纵坐标
+
+plt.plot(x2, y2)  # 绘制折线图，以 x2 为横坐标，y2 为纵坐标
+
+plt.boxplot(y2)  # 绘制箱线图，显示 y2 的五数概括统计信息
+
+```
 
 
 ### 2. pandas入门
