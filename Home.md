@@ -19,3 +19,33 @@ Welcome to the 11_kaggle_ML wiki!
 * 密度估计（Density Estimation）：对数据的概率密度进行建模，以便了解数据的分布情况。
 
 需要注意的是，在半监督学习（Semi-Supervised Learning）和强化学习（Reinforcement Learning）等学习范式中，还有其他形式的学习方式，但有监督学习和无监督学习是两种最基本和常见的学习方法。
+
+
+### 2. 机器学习库
+
+Scikit-learn（也称为sklearn）是一个流行的、用于机器学习的Python库。它为机器学习任务提供了简单高效的工具，涵盖了多种算法和工具，使得在Python环境中进行数据挖掘和数据分析变得更加容易。Scikit-learn建立在NumPy、SciPy和Matplotlib等库的基础上，并与它们紧密集成。
+
+以下是Scikit-learn的一些主要特点和功能：
+
+1. 算法丰富：Scikit-learn包含了大量的监督学习和无监督学习算法，如线性回归、逻辑回归、决策树、支持向量机、K-近邻、聚类算法（如K-Means）、降维算法（如主成分分析PCA）等等。
+
+1. 一致的API：Scikit-learn提供了一致的API接口，使得在切换不同算法时代码变得简单，易于使用和理解。
+
+1. 数据预处理：Scikit-learn提供了丰富的数据预处理功能，包括特征缩放、特征选择、数据变换等，以便于数据的预处理和准备。
+
+1. 模型评估：Scikit-learn提供了多种评估指标和交叉验证技术，用于评估模型的性能和泛化能力。
+
+1. 支持向量机（SVM）：Scikit-learn实现了支持向量机算法，可以用于分类和回归问题。
+
+1. 集成方法：Scikit-learn支持集成学习方法，如随机森林（Random Forest）和梯度提升（Gradient Boosting），这些方法可以提高模型的性能和稳定性。
+
+1. 完整的文档和示例：Scikit-learn提供了详细的文档和示例代码，帮助用户理解每个算法的使用方法和参数设置。
+
+使用Scikit-learn时，通常的步骤包括加载数据、预处理数据、选择合适的模型、拟合模型、评估模型性能，并最终使用训练好的模型进行预测。
+
+安装Scikit-learn可以通过pip命令来完成：
+
+```
+pip install scikit-learn
+```
+由于Scikit-learn是开源的，并且在社区中得到广泛使用，因此你可以轻松地在网上找到大量的教程、案例和示例，帮助你更好地了解和使用这个强大的Python机器学习库。
