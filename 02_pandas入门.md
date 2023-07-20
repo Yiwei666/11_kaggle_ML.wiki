@@ -1,8 +1,37 @@
 ### jupyter notebook
 ---
 
+1. 在cmd窗口中，键入以下命令并按下Enter：
 
+```
+jupyter notebook
 
+```
+
+2. 等待Jupyter Notebook启动
+
+执行上述命令后，Jupyter Notebook将会启动，并在cmd中显示一些日志信息。稍等片刻，然后默认的web浏览器会自动打开一个新标签页，显示Jupyter Notebook的主页面。
+
+**3. 创建一个新的Notebook**
+
+在Jupyter Notebook的主页面，您可以看到文件浏览器和目录结构。点击右上角的“New”按钮，然后选择“Python 3”（或其他可用的内核，如R或Julia），这将创建一个新的Notebook。
+
+**4. 使用Jupyter Notebook**
+
+* 现在您已经进入了一个空白的Jupyter Notebook。每个Notebook由单元格组成，其中可以包含代码、文本或Markdown格式的内容。
+* 在第一个单元格中，您可以输入Python代码。然后，按下Shift + Enter键或点击工具栏中的“运行”按钮来执行该单元格的代码。执行结果将会显示在下方的输出区域。
+* 要添加新的单元格，可以在当前单元格上方或下方点击“+”按钮。通过这种方式，您可以逐步构建代码或文本内容。
+
+**5. 保存和关闭**
+
+* 在您使用Jupyter Notebook时，系统会自动保存Notebook的内容。但是最好定期手动保存一下，以防止意外关闭浏览器标签页时丢失未保存的更改。点击工具栏中的“保存”按钮即可保存当前Notebook。 
+* 要关闭Notebook，可以点击主页面上的“Quit”按钮。关闭浏览器标签页或窗口也将关闭Jupyter Notebook。
+
+**6. 额外提示：**
+
+* 在Notebook中，您还可以使用Markdown语法来创建富文本内容，包括标题、列表、链接、图片等。这有助于更好地组织和展示您的代码和分析结果。
+* Jupyter Notebook还支持在代码中使用图形库（如matplotlib、seaborn等）来绘制图表和可视化数据。
+* 如果需要安装其他内核或扩展Jupyter Notebook的功能，可以使用pip或conda等包管理工具进行安装。
 
 
 
