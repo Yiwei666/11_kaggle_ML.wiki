@@ -37,6 +37,8 @@ jupyter notebook
 
 ### 2. 绘制各种图形
 
+使用 NumPy 和 Matplotlib 绘制散点图、直方图、条形图、折线图和箱线图，分别显示了数组 x2 和与其元素相关的随机数组 y2 的数据分布和统计信息。
+
 ```
 import numpy as np
 import matplotlib.pyplot as plt
