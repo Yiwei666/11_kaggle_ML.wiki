@@ -15,3 +15,43 @@ load_wine 数据集是 scikit-learn（sklearn）库提供的内置数据集之�
 * 数据规模： 数据集包含 178 个样本（实例），每个样本包含 13 个特征和一个目标变量。
 
 使用该数据集的主要目标是构建能够根据化学分析特征准确分类葡萄酒样本到其相应品种的机器学习模型。
+
+```
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# 导入 sklearn 中的数据集
+from sklearn.datasets import load_wine
+data = load_wine()
+
+# 创建 DataFrame，将数据集中的特征数据存储在 df_X 中
+df_X = pd.DataFrame(data.data, columns=data.feature_names)
+
+# 查看 df_X 的前几行数据
+df_X.head()
+
+# 创建 DataFrame，将数据集中的目标数据存储在 df_y 中，并指定列名为 "kind(target)"
+df_y = pd.DataFrame(data.target, columns=["kind(target)"])
+
+# 查看 df_y 的前几行数据
+df_y.head()
+
+# 合并 df_X 和 df_y，按列连接数据，构成最终的 DataFrame df
+df = pd.concat([df_X, df_y], axis=1)
+
+# 查看合并后的 DataFrame df 的前几行数据
+df.head()
+
+# 绘制 df 中 "alcohol" 列的直方图
+plt.hist(df.loc[:, "alcohol"])
+
+# 绘制 df 中 "alcohol" 列的箱线图
+plt.boxplot(df.loc[:, "alcohol"])
+
+# 计算 DataFrame df 中各列之间的相关系数
+df.corr()
+
+# 查看 DataFrame df 的统计信息，包括计数、均值、标准差、最小值、25% 分位数、中位数、75% 分位数、最大值等
+df.describe()
+
+```
