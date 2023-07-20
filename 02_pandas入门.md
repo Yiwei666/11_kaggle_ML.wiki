@@ -1,4 +1,4 @@
-### jupyter notebook
+### 1. jupyter notebook
 ---
 
 **1. 打开Jupyter Notebook**
@@ -39,7 +39,7 @@ jupyter notebook
 
 
 
-### pandas入门
+### 2. pandas入门
 ---
 
 ```
