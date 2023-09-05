@@ -90,3 +90,173 @@ df = pd.read_csv('data.csv')
     - df.corr()：计算列之间的相关性矩阵。
 
     - df.unique()：获取列中唯一值的数组。
+
+# 6. 代码示例
+
+```python
+import pandas as pd
+
+# 从data.txt文件中读取数据，假设第一列是索引列
+data = pd.read_csv('data.txt', sep='\t', index_col=0)
+
+# 使用corr方法计算相关性矩阵，排除第一列
+correlation_matrix = data.iloc[:, :].corr()
+
+print(correlation_matrix)
+
+# 将相关性矩阵转换为二维数组
+correlation_array = correlation_matrix.values
+
+print(correlation_array)
+```
+
+:dart: data.txt原始表格数据结构
+
+```
+Element  Distribution  X-O_BL  X-Si_BL
+P         -1.277         1.57    2.33
+Ti        -0.1411        1.79    2.59
+Mg         0.3604        1.99    2.82
+```
+
+注意：返回的 DataFrame 数据结构中  Element 列为索引列，不同于常规的数据列
+
+
+
+✍️ **pd.read_csv相关语法**
+
+```python
+
+data = pd.read_csv('data.txt', sep='\t', index_col=0)
+
+df = pd.read_csv('data.txt', index_col=0, header=0, delimiter='\t')
+
+# 打印数据框
+print(df)
+
+```
+
+这里的关键点是：
+
+1. `index_col=0 `指定将文件的第一列作为索引列。
+
+2. `header=0 `指定将文件的第一行作为列名行。如果不设置这个参数，pandas 默认会将第一行作为数据行而不是列名行。
+
+3. `delimiter='\t' `指定文件中的分隔符。这里假设文件中的数据是用制表符分隔的。如果是逗号分隔，可以将 delimiter 参数设置为逗号 ','。
+
+- 要查看DataFrame的列名所在的第一行，可以使用df.columns属性，如下所示：
+
+```python
+
+# 查看表格的第一行，即列名所在行
+column_names = df.columns
+print(column_names)
+```
+
+◻️ 结果示例
+```
+[3 rows x 14 columns]
+Index(['Distribution', 'BL(X-O)', 'BL(X-Si)', 'MBO(X-O)', 'MBO(X-Si)',
+       'MC(Si)', 'MC(Silicate)', 'ΔPMF(X-O)', 'ΔPMF(X-Si)', 'CN(X-O)',
+       'CN(X-Si)', 'Edensity(X-O)', 'Edensity(X-Si)', 'Electronegativity'],
+      dtype='object')
+```
+
+
+- 查看数据的前几行或后几行：
+
+```python
+
+# 查看前几行，默认为前5行
+print(df.head())
+
+# 查看后几行，默认为后5行
+print(df.tail())
+```
+
+◽ 结果示例
+```
+         Distribution  BL(X-O)  ...  Edensity(X-Si)  Electronegativity
+Element                         ...                                   
+P             -1.2770     1.57  ...           0.096               2.19
+Ti            -0.1411     1.79  ...           0.057               1.54
+Mg             0.3604     1.99  ...           0.018               1.31
+
+[3 rows x 14 columns]
+         Distribution  BL(X-O)  ...  Edensity(X-Si)  Electronegativity
+Element                         ...                                   
+P             -1.2770     1.57  ...           0.096               2.19
+Ti            -0.1411     1.79  ...           0.057               1.54
+Mg             0.3604     1.99  ...           0.018               1.31
+
+[3 rows x 14 columns]
+```
+
+- 选择单行：
+
+```python
+
+row = df.loc['P']  # 选择Element为'P'的行
+print(row)
+```
+
+◽ 结果示例
+```
+Distribution        -1.277
+BL(X-O)              1.570
+BL(X-Si)             2.330
+MBO(X-O)             1.330
+MBO(X-Si)            0.670
+MC(Si)               0.065
+MC(Silicate)         0.700
+ΔPMF(X-O)            5.460
+ΔPMF(X-Si)           1.220
+CN(X-O)              3.870
+CN(X-Si)             3.780
+Edensity(X-O)        0.195
+Edensity(X-Si)       0.096
+Electronegativity    2.190
+Name: P, dtype: float64
+```
+
+- 选择单列：
+
+```python
+
+element_column = df['Distribution']
+print(element_column)
+```
+
+◽ 结果示例
+```
+Element
+P    -1.2770
+Ti   -0.1411
+Mg    0.3604
+Name: Distribution, dtype: float64
+```
+
+- 选择多行和多列的子集：
+
+```python
+
+subset = df.loc[['P', 'Mg'], ['Distribution', 'X-O_BL']]
+print(subset)
+```
+
+◽ 结果示例
+```
+         Distribution  BL(X-O)
+Element                       
+P             -1.2770     1.57
+Mg             0.3604     1.99
+```
+
+- 如果你想查看索引列的所有值，你可以使用以下方式：
+
+```python
+
+# 查看索引列的所有值
+index_column_values = df.index
+print(index_column_values)
+```
