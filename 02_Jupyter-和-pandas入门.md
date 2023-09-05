@@ -54,7 +54,7 @@ jupyter notebook --browser=firefox          # 指定浏览器打开
 
 使用 NumPy 和 Matplotlib 绘制散点图、直方图、条形图、折线图和箱线图，分别显示了数组 x2 和与其元素相关的随机数组 y2 的数据分布和统计信息。
 
-```
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -75,10 +75,10 @@ plt.boxplot(y2)  # 绘制箱线图，显示 y2 的五数概括统计信息
 ```
 
 
-### 2. pandas入门
+### 3. pandas入门
 ---
 
-```
+```python
 import pandas as pd
 
 # 创建一个字典，包含姓名、年龄和城市信息
