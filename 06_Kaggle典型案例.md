@@ -14,8 +14,8 @@
 
 3. Kaggle Digit Recognizer Competition:
 
-问题：通过图像识别手写数字。
-数据集包含手写数字的灰度图像像素值。
+    - 问题：通过图像识别手写数字。
+    - 数据集包含手写数字的灰度图像像素值。
 
 4. Kaggle San Francisco Crime Classification Competition:
 
