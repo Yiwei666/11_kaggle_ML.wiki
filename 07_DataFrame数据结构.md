@@ -267,3 +267,23 @@ Mg             0.3604     1.99
 index_column_values = df.index
 print(index_column_values)
 ```
+
+📌 **df.loc和df.iloc区别**
+
+loc和iloc是pandas中用于选择DataFrame或Series中数据的方法，它们具有以下区别：
+
+- loc（标签定位）：
+     - 使用标签来选择数据。这意味着你可以使用行和列的标签来定位数据。
+     - 它的语法为df.loc[row_label, column_label]，其中row_label和column_label可以是标签值或标签切片。
+     - 包括所选的行和列。
+
+- iloc（整数定位）：
+     - 使用整数位置来选择数据。这意味着你可以使用行和列的整数位置（从0开始）来定位数据。
+     - 它的语法为df.iloc[row_index, column_index]，其中row_index和column_index是整数索引或整数切片。
+     - 不包括所选的行和列。
+
+
+
+
+
+
