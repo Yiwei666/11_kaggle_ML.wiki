@@ -93,6 +93,8 @@ df = pd.read_csv('data.csv')
 
 # 6. 代码示例
 
+这段代码使用pandas库读取名为'data.txt'的文本文件中的数据，计算数据的相关性矩阵，然后将该相关性矩阵转换为NumPy数组，最终输出相关性矩阵和其对应的NumPy数组。
+
 ```python
 import pandas as pd
 
@@ -154,6 +156,7 @@ print(column_names)
 ```
 
 ◻️ 结果示例
+
 ```
 [3 rows x 14 columns]
 Index(['Distribution', 'BL(X-O)', 'BL(X-Si)', 'MBO(X-O)', 'MBO(X-Si)',
@@ -174,7 +177,8 @@ print(df.head())
 print(df.tail())
 ```
 
-◽ 结果示例
+◻️ 结果示例
+
 ```
          Distribution  BL(X-O)  ...  Edensity(X-Si)  Electronegativity
 Element                         ...                                   
@@ -200,7 +204,8 @@ row = df.loc['P']  # 选择Element为'P'的行
 print(row)
 ```
 
-◽ 结果示例
+◻️ 结果示例
+
 ```
 Distribution        -1.277
 BL(X-O)              1.570
@@ -227,7 +232,8 @@ element_column = df['Distribution']
 print(element_column)
 ```
 
-◽ 结果示例
+◻️ 结果示例
+
 ```
 Element
 P    -1.2770
@@ -244,7 +250,8 @@ subset = df.loc[['P', 'Mg'], ['Distribution', 'X-O_BL']]
 print(subset)
 ```
 
-◽ 结果示例
+◻️ 结果示例
+
 ```
          Distribution  BL(X-O)
 Element                       
