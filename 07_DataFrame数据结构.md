@@ -37,6 +37,39 @@ import pandas as pd
 df = pd.read_csv('data.csv')
 ```
 
+
+4. DataFrame数据结构示例
+
+可以使用Pandas库中的DataFrame()函数来使用字典创建一个简单的DataFrame数据结构示例。下面是一个示例代码：
+
+```python
+import pandas as pd
+
+# 创建字典
+data = {'Name': ['Tom', 'John', 'Emma', 'Olivia'],
+        'Age': [21, 25, 22, 24],
+        'City': ['New York', 'London', 'Paris', 'Tokyo']}
+
+# 创建DataFrame
+df = pd.DataFrame(data)
+
+# 打印DataFrame
+print(df)
+```
+
+输出结果为：
+
+```
+     Name  Age      City
+0     Tom   21  New York
+1    John   25    London
+2    Emma   22     Paris
+3  Olivia   24     Tokyo
+```
+
+在示例代码中，首先创建了一个包含三个列（'Name'，'Age'，'City'）的字典数据。然后使用DataFrame()函数将字典数据转换为DataFrame数据结构。最后打印输出DataFrame内容。
+
+
 # 2. 基本操作
 
 - 一旦创建了 DataFrame，你可以执行许多基本操作，包括：
