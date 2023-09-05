@@ -90,6 +90,26 @@ df.describe() # 查看数值型列的汇总统计
 df.dtypes # 查看各字段类型
 df.axes # 显示数据行和列名
 df.columns # 列名
+
+df.mean() # 返回所有列的均值
+df.mean(1) # 返回所有行的均值，下同
+df.corr() # 返回列与列之间的相关系数
+df.count() # 返回每一列中的非空值的个数
+df.max() # 返回每一列的最大值
+df.min() # 返回每一列的最小值
+df.median() # 返回每一列的中位数
+df.std() # 返回每一列的标准差
+df.var() # 方差
+
+df.sort_values(by='Q1') # 按Q1列数据升序排列
+df.sort_values(by='Q1', ascending=False) # 降序
+
+
+
+
+
+
+
 ```
 
 
