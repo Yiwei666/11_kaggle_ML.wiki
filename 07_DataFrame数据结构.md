@@ -283,6 +283,96 @@ loc和iloc是pandas中用于选择DataFrame或Series中数据的方法，它们�
      - 不包括所选的行和列。
 
 
+# 7. 操作和处理数据
+
+Pandas提供了丰富的函数和方法来操纵和处理DataFrame中的数据。以下是一些常用的DataFrame操作和处理函数，每个函数都附带了示例代码：
+
+- 数据读取与创建：
+     - pd.read_csv()：从CSV文件读取数据。
+     - pd.DataFrame()：从Python数据结构（如字典或列表）创建DataFrame。
+
+```python
+
+import pandas as pd
+
+# 从CSV文件读取数据
+df = pd.read_csv('data.csv')
+
+# 从字典创建DataFrame
+data = {'A': [1, 2, 3], 'B': [4, 5, 6]}
+df = pd.DataFrame(data)
+```
+
+- 基本信息查看：
+
+     - df.head()：查看DataFrame的前几行。
+     - df.tail()：查看DataFrame的后几行。
+     - df.info()：查看DataFrame的基本信息。
+     - df.describe()：生成统计摘要。
+
+```python
+
+print(df.head())
+print(df.describe())
+```
+
+- 选择与过滤数据：
+
+     - df['column_name']：选择单列。
+     - df[['col1', 'col2']]：选择多列。
+     - df.loc[row_label, col_label]：通过标签选择数据。
+     - df.iloc[row_index, col_index]：通过整数位置选择数据。
+     - df[df['column'] > value]：根据条件过滤数据。
+
+```python
+
+selected_column = df['A']
+subset = df.loc[df['B'] > 4, ['A', 'B']]
+```
+
+- 数据排序：
+
+     - df.sort_values(by='column_name')：按列值排序。
+     - df.sort_index()：按索引排序。
+
+```python
+
+sorted_df = df.sort_values(by='A', ascending=False)
+```
+
+- 数据分组与聚合：
+
+     - df.groupby('column_name').mean()：按列分组并计算均值。
+     - df.groupby('column_name').sum()：按列分组并计算总和。
+
+```python
+
+grouped_mean = df.groupby('A').mean()
+```
+
+- 数据处理与转换：
+
+     - df.apply(func)：对DataFrame的每个元素应用函数。
+     - df.fillna(value)：填充缺失值。
+     - df.dropna()：删除包含缺失值的行。
+     - df.replace(old_value, new_value)：替换特定值。
+
+```python
+
+df['A'] = df['A'].apply(lambda x: x * 2)
+df.fillna(0, inplace=True)
+```
+
+- 数据导出：
+
+     - df.to_csv('filename.csv')：将DataFrame保存为CSV文件。
+     - df.to_excel('filename.xlsx')：将DataFrame保存为Excel文件。
+
+```python
+
+df.to_csv('new_data.csv', index=False)
+```
+这些是一些常见的DataFrame操作和处理函数。根据具体任务需求，你可以结合这些函数来操作和处理数据。
 
 
 
