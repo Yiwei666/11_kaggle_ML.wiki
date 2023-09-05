@@ -104,7 +104,9 @@ df.var() # 方差
 df.sort_values(by='Q1') # 按Q1列数据升序排列
 df.sort_values(by='Q1', ascending=False) # 降序
 
-
+pd.read_csv(data, header=0) # 第一行
+pd.read_csv(data, header=None) # 没有表头
+pd.read_csv(data, header=[0,1,3]) # 多层索引MultiIndex
 
 
 
