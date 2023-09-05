@@ -5,7 +5,7 @@
 
 * 在cmd窗口中，键入以下命令并按下Enter：
 
-```
+```cmd
 jupyter notebook                            # 使用默认浏览器打开
 
 jupyter notebook --browser=firefox          # 指定浏览器打开
