@@ -82,6 +82,18 @@ print(df)
 
     - 查看索引：使用 df.index 查看 DataFrame 的索引。
 
+
+```python
+df.shape # (100, 6) 查看行数和列数
+df.info() # 查看索引、数据类型和内存信息
+df.describe() # 查看数值型列的汇总统计
+df.dtypes # 查看各字段类型
+df.axes # 显示数据行和列名
+df.columns # 列名
+```
+
+
+
 # 3. 索引和选择数据
 
 - DataFrame 提供了多种方式来选择和访问数据：
