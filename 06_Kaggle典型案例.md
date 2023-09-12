@@ -17,6 +17,8 @@
     - 问题：通过图像识别手写数字。
     - 数据集包含手写数字的灰度图像像素值。
 
+https://www.kaggle.com/competitions/digit-recognizer/overview
+
 4. Kaggle San Francisco Crime Classification Competition:
 
     - 问题：根据时间和地点预测旧金山的犯罪类型。
