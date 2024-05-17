@@ -16,7 +16,7 @@ load_wine 数据集是 scikit-learn（sklearn）库提供的内置数据集之�
 
 使用该数据集的主要目标是构建能够根据化学分析特征准确分类葡萄酒样本到其相应品种的机器学习模型。
 
-```
+```py
 import pandas as pd
 import matplotlib.pyplot as plt
 
@@ -58,7 +58,7 @@ df.describe()
 
 通过 scatter_matrix 函数绘制了 DataFrame 中的散点图矩阵，以直观地展示数据中多个数值型列之间的相关性和分布情况。
 
-```
+```py
 import pandas as pd
 import matplotlib.pyplot as plt
 
